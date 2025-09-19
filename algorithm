@@ -1,0 +1,12 @@
+Find Maximum in an Array
+
+1. Start
+2. Input the number of elements n in the array.
+3. Input the n elements of the array.
+4. Initialize a variable max with the first element of the array.
+5. For each element arr[i] in the array:
+   If arr[i] > max then
+   Update max = arr[i]
+6.End For loop
+7. Output the value of max as the maximum element in the array.
+8. Stop
