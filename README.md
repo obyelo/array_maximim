@@ -1,1 +1,1 @@
-# array_maximim
+# array_maximum
